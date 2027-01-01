@@ -1,1 +1,19 @@
-{}
+{
+  "studio": "ABABIL STUDIO",
+  "version": "1.0.0",
+  "updated_at": "2027-01-01",
+  "items": [
+    {
+      "id": "ababil-001",
+      "title": "নমুনা নাশিদ বা গানের শিরোনাম",
+      "artist": "আবাবিল শিল্পীগোষ্ঠী",
+      "category": "nashid",
+      "language": "bn",
+      "duration": "03:45",
+      "media_type": "audio",
+      "media_url": "https://drive.google.com/file/d/YOUR_FILE_ID/view",
+      "cover_url": "https://drive.google.com/file/d/YOUR_COVER_ID/view",
+      "tags": ["featured", "studio"]
+    }
+  ]
+}
