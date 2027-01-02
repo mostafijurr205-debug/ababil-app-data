@@ -1,6 +1,6 @@
 {
   "app": "ababil-studio",
-  "updated_at": "2027-01-02T12:56:00+06:00",
+  "updated_at": "2027-01-02T12:15:05.657Z",
   "logo": "",
   "promo_banners": [
     "",
@@ -31,6 +31,11 @@
       "name": "শিল্পী ৪",
       "role": "কণ্ঠশিল্পী",
       "photo": ""
+    },
+    {
+      "name": "আবাবিল শিল্পীগোষ্ঠী",
+      "role": "কণ্ঠশিল্পী",
+      "photo": "https://drive.google.com/file/d/1rmzHfw_XAwaLpWFAM8XVjuClxEOb8GgZ/view"
     }
   ]
 }
