@@ -1,7 +1,7 @@
 {
   "app": "ababil-studio",
   "type": "video",
-  "updated_at": "2027-01-02T12:56:00+06:00",
+  "updated_at": "2027-01-02T12:15:05.657Z",
   "folders": [
     "নাশিদ",
     "হামদ",
@@ -21,6 +21,15 @@
       "language": "bn",
       "duration": "04:12",
       "media_url": ""
+    },
+    {
+      "id": "ababil-001",
+      "title": "নমুনা নাশিদ বা গানের শিরোনাম",
+      "artist": "আবাবিল শিল্পীগোষ্ঠী",
+      "folder": "নাশিদ",
+      "language": "bn",
+      "duration": "03:45",
+      "media_url": "https://drive.google.com/file/d/1eHhI3qvPyl1Ft540o4OUlXho7Cl1NbOp/view"
     }
   ]
 }
