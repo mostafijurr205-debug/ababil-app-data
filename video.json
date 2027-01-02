@@ -1,0 +1,26 @@
+{
+  "app": "ababil-studio",
+  "type": "video",
+  "updated_at": "2027-01-02T19:08:00+06:00",
+  "folders": [
+    "নাশিদ",
+    "হামদ",
+    "স্টুডিও সেশন"
+  ],
+  "latest_video": {
+    "title": "সাম্প্রতিক রিলিজ ভিডিও",
+    "caption": "নতুন ভিডিও দেখতে প্লে বাটনে চাপ দিন",
+    "url": ""
+  },
+  "items": [
+    {
+      "id": "video-1",
+      "title": "",
+      "artist": "",
+      "folder": "স্টুডিও সেশন",
+      "language": "bn",
+      "duration": "",
+      "media_url": ""
+    }
+  ]
+}
