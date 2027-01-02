@@ -1,0 +1,15 @@
+{
+  "app": "ababil-studio",
+  "version": "1.0.0",
+  "updated_at": "2027-01-02T19:08:00+06:00",
+  "structure": {
+    "folders": [
+      "নাশিদ",
+      "হামদ",
+      "স্টুডিও সেশন"
+    ],
+    "default_theme": "ocean",
+    "default_language": "bn"
+  },
+  "items": []
+}
