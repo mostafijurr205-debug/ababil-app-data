@@ -1,7 +1,7 @@
 {
   "app": "ababil-studio",
   "backup_type": "editor_snapshot",
-  "updated_at": "2027-01-02T12:15:05.657Z",
+  "updated_at": "2027-01-02T13:11:53.146Z",
   "state": {
     "pin": "1991m",
     "recPin": "ababil91",
@@ -102,6 +102,7 @@
       "fb": "https://facebook.com",
       "extras": []
     },
-    "footer": "আবাবিল সর্বস্বত্ব সংরক্ষিত ২০২৭"
+    "footer": "আবাবিল সর্বস্বত্ব সংরক্ষিত ২০২৭",
+    "_lastEditorSync": "2027-01-02T12:15:05.657Z"
   }
 }
