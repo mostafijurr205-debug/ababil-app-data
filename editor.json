@@ -1,0 +1,66 @@
+{
+  "app": "ababil-studio",
+  "backup_type": "editor_snapshot",
+  "updated_at": "2027-01-02T09:45:00+06:00",
+  "state": {
+    "lang": "bn",
+    "theme": "ocean",
+    "title": "আবাবিল স্টুডিও",
+    "sub": "ABABIL STUDIO",
+    "about": "আসসালামু আলাইকুম",
+    "logo": "",
+    "ad1": "",
+    "ad2": "",
+    "vidTitle": "সাম্প্রতিক রিলিজ ভিডিও",
+    "vidCap": "নতুন ভিডিও দেখতে প্লে বাটনে চাপ দিন",
+    "vidUrl": "",
+    "owner": {
+      "name": "মোঃ মোস্তাফিজুর রহমান",
+      "bio": "পরিচালক ও সত্ত্বাধিকারী, আবাবিল স্টুডিও।",
+      "email": "ababilstudio@gmail.com",
+      "phone": "+8801700000000",
+      "img": ""
+    },
+    "folders": [
+      "নাশিদ",
+      "হামদ",
+      "স্টুডিও সেশন"
+    ],
+    "artists": [
+      {
+        "name": "শিল্পী ১",
+        "role": "কণ্ঠশিল্পী",
+        "img": "",
+        "songs": []
+      },
+      {
+        "name": "শিল্পী ২",
+        "role": "কণ্ঠশিল্পী ও গীতিকার",
+        "img": "",
+        "songs": []
+      },
+      {
+        "name": "শিল্পী ৩",
+        "role": "আবৃত্তি ও পারফর্মার",
+        "img": "",
+        "songs": []
+      },
+      {
+        "name": "শিল্পী ৪",
+        "role": "কণ্ঠশিল্পী",
+        "img": "",
+        "songs": []
+      }
+    ],
+    "contact": {
+      "addr": "মহাখালী, ঢাকা",
+      "email": "ababilstudio@gmail.com",
+      "wa": "https://wa.me/8801700000000",
+      "imo": "+8801700000000",
+      "yt": "https://youtube.com",
+      "fb": "https://facebook.com",
+      "extras": []
+    },
+    "footer": "আবাবিল সর্বস্বত্ব সংরক্ষিত ২০২৭"
+  }
+}
