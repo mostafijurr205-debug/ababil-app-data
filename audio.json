@@ -1,0 +1,21 @@
+{
+  "app": "ababil-studio",
+  "type": "audio",
+  "updated_at": "2027-01-02T09:45:00+06:00",
+  "folders": [
+    "নাশিদ",
+    "হামদ",
+    "স্টুডিও সেশন"
+  ],
+  "items": [
+    {
+      "id": "aud-001",
+      "title": "নমুনা নাশিদ ১",
+      "artist": "শিল্পী ১",
+      "folder": "নাশিদ",
+      "language": "bn",
+      "duration": "03:45",
+      "media_url": ""
+    }
+  ]
+}
