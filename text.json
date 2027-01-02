@@ -1,12 +1,12 @@
 {
   "app": "ababil-studio",
   "language": "bn",
-  "updated_at": "2027-01-02T12:56:00+06:00",
+  "updated_at": "2027-01-02T12:15:05.657Z",
   "site_title": "আবাবিল স্টুডিও",
   "subtitle": "ABABIL STUDIO",
-  "intro": "আবাবিল স্টুডিওতে আপনাকে স্বাগতম",
+  "intro": "আবাবিল স্টুডিও",
   "greeting": "আসসালামু আলাইকুম",
-  "description": "ইসলামি নাশিদ, হামদ, আবৃত্তি ও স্টুডিও সেশনের ডিজিটাল আর্কাইভ।",
+  "description": "নতুন ভিডিও দেখতে প্লে বাটনে চাপ দিন",
   "contact": {
     "addr": "মহাখালী, ঢাকা",
     "email": "ababilstudio@gmail.com",
