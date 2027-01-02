@@ -1,10 +1,13 @@
 {
   "app": "ababil-studio",
   "backup_type": "editor_snapshot",
-  "updated_at": "2027-01-02T12:56:00+06:00",
+  "updated_at": "2027-01-02T12:15:05.657Z",
   "state": {
+    "pin": "1991m",
+    "recPin": "ababil91",
+    "actPin": "as1991",
     "lang": "bn",
-    "theme": "ocean",
+    "theme": "berry",
     "title": "আবাবিল স্টুডিও",
     "sub": "ABABIL STUDIO",
     "about": "আসসালামু আলাইকুম",
@@ -31,7 +34,28 @@
         "name": "শিল্পী ১",
         "role": "কণ্ঠশিল্পী",
         "img": "",
-        "songs": []
+        "songs": [
+          {
+            "id": "aud-001",
+            "title": "নমুনা নাশিদ ১",
+            "folder": "নাশিদ",
+            "url": "",
+            "type": "audio",
+            "language": "bn",
+            "duration": "03:45",
+            "source": "github"
+          },
+          {
+            "id": "vid-001",
+            "title": "নমুনা ভিডিও রিলিজ ১",
+            "folder": "স্টুডিও সেশন",
+            "url": "",
+            "type": "video",
+            "language": "bn",
+            "duration": "04:12",
+            "source": "github"
+          }
+        ]
       },
       {
         "name": "শিল্পী ২",
@@ -50,6 +74,23 @@
         "role": "কণ্ঠশিল্পী",
         "img": "",
         "songs": []
+      },
+      {
+        "name": "আবাবিল শিল্পীগোষ্ঠী",
+        "role": "কণ্ঠশিল্পী",
+        "img": "https://drive.google.com/file/d/1rmzHfw_XAwaLpWFAM8XVjuClxEOb8GgZ/view",
+        "songs": [
+          {
+            "id": "ababil-001",
+            "title": "নমুনা নাশিদ বা গানের শিরোনাম",
+            "folder": "নাশিদ",
+            "url": "https://drive.google.com/file/d/1eHhI3qvPyl1Ft540o4OUlXho7Cl1NbOp/view",
+            "type": "video",
+            "language": "bn",
+            "duration": "03:45",
+            "source": "github"
+          }
+        ]
       }
     ],
     "contact": {
